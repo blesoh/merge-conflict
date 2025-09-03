@@ -1,3 +1,4 @@
 -wrote some documentation
 -planned out the next feature
--had a meeting with the client
+-had a meeting with the design team
+-started working on the new task
